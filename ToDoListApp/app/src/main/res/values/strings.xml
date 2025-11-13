@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ToDoListApp</string>
+    <string-array name="status_array">
+        <item>Belum Selesai</item>
+        <item>Selesai</item>
+    </string-array>
+
+</resources>

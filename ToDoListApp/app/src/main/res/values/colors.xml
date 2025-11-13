@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white_bg">#FFFFFF</color>
+    <color name="green_pastel">#C8E6C9</color> <!-- hijau pastel lembut -->
+    <color name="green_accent">#81C784</color> <!-- untuk tombol -->
+    <color name="gray_text">#424242</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="green_600">#43A047</color>
+    <color name="red_400">#EF5350</color>
+</resources>
+
